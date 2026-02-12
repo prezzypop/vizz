@@ -1,0 +1,12 @@
+ultralytics
+opencv-python
+torch
+torchvision
+timm
+numpy
+pyttsx3
+SpeechRecognition
+PyAudio
+pytesseract
+pillow
+python-dateutil
